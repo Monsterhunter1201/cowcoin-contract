@@ -6,13 +6,7 @@
 	"output": {
 		"abi": [
 			{
-				"inputs": [
-					{
-						"internalType": "uint256",
-						"name": "initialSupply",
-						"type": "uint256"
-					}
-				],
+				"inputs": [],
 				"stateMutability": "nonpayable",
 				"type": "constructor"
 			},
@@ -252,7 +246,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"contracts/Cowcoin.sol": "Cowcoin"
+			"contracts/cowcoin.sol": "Cowcoin"
 		},
 		"evmVersion": "shanghai",
 		"libraries": {},
@@ -266,12 +260,12 @@
 		"remappings": []
 	},
 	"sources": {
-		"contracts/Cowcoin.sol": {
-			"keccak256": "0x86f881e7baa3f72729bcaee425f5cda90eace830f41d092818bccd2b6b3d84af",
+		"contracts/cowcoin.sol": {
+			"keccak256": "0x8354ba602345cac78d22d735dadb4df0ff6a5cdc8f76172b80802c7b683b78e0",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://842998096531e6cdc790d46683f941cdbf7860078a4600727fa412d6ddef7bea",
-				"dweb:/ipfs/QmUgBmH5b4fSJPJ9gzQh7EJXyxmNabeUCGyFBhdjfrxQp4"
+				"bzz-raw://10406e71db8c22ee9e7745f9b9359a82d2fc7e56f9f23d007d0719834abab928",
+				"dweb:/ipfs/Qmf9ZbA7dkG3jfL2ShBy3Zafavbd1MqqfBJteNazyvE7Je"
 			]
 		}
 	},
